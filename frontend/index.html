@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consulta Processual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Consulta Processual</h1>
+      <p class="subtitle">Consulte a situação de um processo judicial pelo número único CNJ (dados oficiais via DataJud).</p>
+    </header>
+
+    <form id="form-consulta" class="form-consulta">
+      <div class="campo">
+        <label for="numero">Número do processo</label>
+        <input
+          id="numero"
+          name="numero"
+          type="text"
+          placeholder="0000000-00.0000.0.00.0000"
+          autocomplete="off"
+          required
+        />
+      </div>
+
+      <div class="campo">
+        <label for="tribunal">Tribunal</label>
+        <select id="tribunal" name="tribunal" required>
+          <option value="" disabled selected>Carregando tribunais...</option>
+        </select>
+      </div>
+
+      <button type="submit" id="btn-consultar">Consultar</button>
+    </form>
+
+    <section id="resultado" class="resultado" hidden></section>
+    <section id="erro" class="erro" hidden></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
