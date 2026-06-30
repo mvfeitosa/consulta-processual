@@ -10,6 +10,11 @@ app.use(express.static("../frontend"));
 const DATAJUD_BASE = "https://api-publica.datajud.cnj.jus.br";
 const API_KEY = process.env.DATAJUD_API_KEY;
 
+// GET /health — verifica se o servidor está de pé
+app.get("/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
 // GET /api/tribunais — lista de tribunais disponíveis, pro frontend montar o dropdown
 app.get("/api/tribunais", (req, res) => {
   res.json(TRIBUNAIS);
