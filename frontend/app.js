@@ -4,6 +4,7 @@ const form = document.getElementById("form-consulta");
 const numeroInput = document.getElementById("numero");
 const tribunalSelect = document.getElementById("tribunal");
 const btnConsultar = document.getElementById("btn-consultar");
+const btnLimpar = document.getElementById("btn-limpar");
 const resultadoEl = document.getElementById("resultado");
 const erroEl = document.getElementById("erro");
 
@@ -100,6 +101,16 @@ function mostrarErro(mensagem) {
   erroEl.textContent = mensagem;
   erroEl.hidden = false;
 }
+
+btnLimpar.addEventListener("click", () => {
+  numeroInput.value = "";
+  tribunalSelect.selectedIndex = 0;
+  resultadoEl.hidden = true;
+  erroEl.hidden = true;
+  resultadoEl.innerHTML = "";
+  erroEl.textContent = "";
+  numeroInput.focus();
+});
 
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
