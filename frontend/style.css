@@ -94,6 +94,102 @@ button:disabled {
   cursor: not-allowed;
 }
 
+.favoritos {
+  margin-top: 24px;
+}
+
+.favoritos h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.favoritos-vazio {
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.favoritos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.favorito-item {
+  background: var(--cor-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.favorito-consultar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  background: none;
+  color: var(--cor-texto);
+  border: none;
+  padding: 4px;
+  font-weight: normal;
+  text-align: left;
+}
+
+.favorito-consultar:hover {
+  background: var(--cor-fundo);
+}
+
+.favorito-tribunal {
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
+}
+
+.favorito-numero {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.favorito-remover {
+  background: none;
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-erro);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.favorito-remover:hover {
+  background: var(--cor-erro-fundo);
+}
+
+.resultado-acoes {
+  margin-top: 24px;
+}
+
+.btn-favorito {
+  background: var(--cor-card);
+  color: var(--cor-primaria);
+  border: 1px solid var(--cor-primaria);
+}
+
+.btn-favorito:hover {
+  background: var(--cor-fundo);
+}
+
+.btn-favorito.favoritado {
+  background: var(--cor-primaria);
+  color: white;
+}
+
 .resultado {
   margin-top: 24px;
 }
